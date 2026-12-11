@@ -1,3 +1,7 @@
+# Tehtävä 0.5
+ 
+```mermaid
+
 sequenceDiagram
     participant browser
     participant server
@@ -25,3 +29,4 @@ sequenceDiagram
     deactivate server
 
     Note right of browser: Browser renders the notes from the JSON data
+```
